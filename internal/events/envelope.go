@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-const CurrentSchemaVersion = "1"
+const CurrentSchemaVersion = "2"
 
 // Envelope is the wrapper around every event that enters the pipeline.
 // Field names are part of the wire contract; do not rename without bumping

@@ -1,0 +1,8 @@
+# Twitch channels to read chat from.
+# One per line: bare name, @name, or a full twitch.tv URL.
+# Blank lines and text after '#' are ignored.
+
+alveus
+marinemammalrescue
+ferretsoftware
+kaicenat

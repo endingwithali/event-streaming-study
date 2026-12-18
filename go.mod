@@ -2,7 +2,10 @@ module github.com/endingwithali/event-streaming-study
 
 go 1.27.3
 
-require github.com/twmb/franz-go v1.22.4
+require (
+	github.com/coder/websocket v1.8.17
+	github.com/twmb/franz-go v1.22.4
+)
 
 require (
 	github.com/klauspost/compress v1.20.5 // indirect
