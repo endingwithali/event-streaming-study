@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+auth.json
+*.key
+*.secret
+secrets/
+bin/
+*.test
+coverage.out
+.DS_Store
+.harness-workspace.json
+AGENTS.md
+todo.md
